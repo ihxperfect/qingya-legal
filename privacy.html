@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <title>轻压（QingYa）隐私政策 · Privacy Policy</title>
+  <meta name="description" content="轻压（QingYa）隐私政策：100% 端侧本地计算，无开发者服务器，不追踪、不上传任何 Apple 健康数据。" />
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-soft: #f0f3f7;
+      --text: #18202c;
+      --text-secondary: #526071;
+      --border: rgba(24, 32, 44, 0.09);
+      --accent: #2c7a7b;
+      --accent-soft: rgba(44, 122, 123, 0.12);
+      --warm: #d96b38;
+      --warm-soft: rgba(217, 107, 56, 0.12);
+      --shadow: 0 8px 30px rgba(15, 23, 42, 0.05);
+      --radius: 18px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1318;
+        --surface: #171d25;
+        --surface-soft: #1f2733;
+        --text: #eef2f7;
+        --text-secondary: #9aa7b8;
+        --border: rgba(238, 242, 247, 0.1);
+        --accent: #4fd1c5;
+        --accent-soft: rgba(79, 209, 197, 0.14);
+        --warm: #f69666;
+        --warm-soft: rgba(246, 150, 102, 0.15);
+        --shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .brand-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent), #4299e1);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(44, 122, 123, 0.25);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      padding: 4px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0 0 22px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .highlight {
+      background: var(--surface-soft);
+      border-left: 3.5px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 0 0 24px;
+      font-size: 14.5px;
+    }
+
+    .notice {
+      background: var(--warm-soft);
+      border-left: 3.5px solid var(--warm);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 18px 0 0;
+      font-size: 14px;
+    }
+
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 18px;
+      line-height: 1.4;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+
+    .footer {
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Progressive enhancement: without JS all languages stay readable; with JS only active language shows */
+    body.js-ready [data-lang] { display: none; }
+    body.js-ready [data-lang].active { display: block; }
+
+    @media (max-width: 520px) {
+      .wrap { padding: 18px 14px 48px; }
+      .card { padding: 22px 18px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="./index.html">
+        <span class="brand-dot" aria-hidden="true">Q</span>
+        <span>轻压 · QingYa</span>
+      </a>
+      <nav class="lang-switch" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-set-lang="zh-Hans">简体中文</button>
+        <button type="button" class="lang-btn" data-set-lang="zh-Hant">繁體中文</button>
+        <button type="button" class="lang-btn" data-set-lang="en">English</button>
+      </nav>
+    </header>
+
+    <!-- ==================== 简体中文 ==================== -->
+    <main class="card active" data-lang="zh-Hans">
+      <span class="badge">隐私政策</span>
+      <h1>轻压（QingYa）隐私政策</h1>
+      <p class="meta">生效与更新日期：2026 年 12 月 19 日 · 适用版本：iOS / watchOS</p>
+
+      <div class="highlight">
+        <strong>一句话说明：</strong>轻压是一款 <strong>100% 端侧本地计算</strong> 的应用。我们不设开发者后端服务器，不要求注册账号，不嵌入任何第三方广告或统计追踪 SDK，也绝不会将你的健康或生活数据上传至开发者或任何第三方。
+      </div>
+
+      <h2>1. 零账号、零开发者服务器与零追踪</h2>
+      <p>使用轻压（QingYa）无需创建账号，我们不收集你的姓名、手机号、电子邮箱、地理位置或广告标识符（IDFA）。App 内不集成任何第三方数据分析、崩溃上报或广告追踪组件。</p>
+
+      <h2>2. Apple 健康（HealthKit）数据读取与使用边界</h2>
+      <p>仅在你明确授权后，轻压会在你的设备本地<strong>只读访问</strong>以下 Apple 健康数据，用于计算日间生理负荷变化、隔夜恢复趋势及个人长期参考线：</p>
+      <ul>
+        <li>心率、心率变异性（HRV / SDNN）、逐搏心跳序列（Heartbeat Series）</li>
+        <li>睡眠分析、呼吸频率、睡眠手腕温度</li>
+        <li>体能训练、活动能量与日常步数/活动状态（用于识别运动与运动后恢复期）</li>
+        <li>正念分钟（用于隔离主动呼吸训练，避免干扰日常压力评估）</li>
+        <li>经期记录（可选，用于提供更温和的生理期基线体谅保护）</li>
+        <li>单导联心电图记录（ECG，可选，仅在你主动点击同步时于本地分析窦性心律片段）</li>
+      </ul>
+      <p>所有上述数据的处理 <strong>100% 在你的 iPhone 本地完成</strong>，轻压严格遵循 Apple HealthKit 隐私准则：绝不将任何健康数据用于广告投放、用户画像、数据交易或共享给任何第三方。</p>
+
+      <h2>3. 本地存储、跨端传输与 90 天精细记录裁剪</h2>
+      <p>计算后的个人趋势摘要与生活记录保存在你的设备本地数据库（SwiftData），并通过 Apple 原生 App Groups 与 WatchConnectivity 在你自己的 iPhone、桌面小组件与 Apple Watch 之间同步轻量展示快照（不包含第三方网络传输）。</p>
+      <p>遵循数据最小化原则，App 会自动清理超过 90 天的原始体征明细与时间片缓存，同时保留你的每日总结、生活标签与长期趋势。</p>
+
+      <h2>4. 可选的 iCloud 私有同步与本地备份</h2>
+      <p>如果你主动开启 iCloud 同步功能，轻压仅会将你的<strong>生活标签、状态模式标记及个性化偏好设置</strong>通过 Apple CloudKit 保存在<strong>你个人的 iCloud 私有数据库（Private Database）</strong>中。开发者无权访问、查看或解密你的 iCloud 私有数据。你的健康体征本身由 Apple 健康与 iCloud 原生机制同步。</p>
+      <p>你也可以随时在 App「设置」中免费将个人记录导出为本地 JSON / CSV 文件，或从本地 JSON 备份一键恢复。</p>
+
+      <h2>5. 应用内购买与订阅</h2>
+      <p>轻压 Pro 的订阅与买断交易全部通过 Apple App Store（StoreKit 2）完成，并在本机完成加密票据校验。开发者不会获取你的银行卡号、账单地址或 Apple ID 账户信息。</p>
+
+      <h2>6. 你的数据控制权与删除方式</h2>
+      <ul>
+        <li><strong>撤回健康授权：</strong>你可随时前往 iPhone「系统设置 → 隐私与安全性 → 健康 → 轻压」关闭任意或全部数据读取权限。</li>
+        <li><strong>删除本地数据：</strong>卸载轻压即可清除设备上的全部本地应用数据。</li>
+        <li><strong>删除 iCloud 私有备份：</strong>如曾开启 iCloud 同步，你可在「系统设置 → Apple ID → iCloud → 管理储存空间」中随时删除轻压的私有同步数据。</li>
+      </ul>
+
+      <h2>7. 儿童隐私</h2>
+      <p>轻压不面向 13 周岁（或所在司法辖区规定的最低数字同意年龄）以下的儿童提供服务，亦不主动收集任何人的个人身份信息。</p>
+
+      <h2>8. 非医疗声明</h2>
+      <div class="notice">
+        轻压（QingYa）不是医疗器械。App 内展示的精力电量、生理负荷、隔夜恢复、呼吸与腕温偏离提示及心电图分析结果仅供日常健康参考与自我观察，<strong>不构成医疗诊断、治疗、治愈或预防任何疾病的依据</strong>。如感身体明显不适，请及时咨询专业医疗人员。
+      </div>
+
+      <h2>9. 政策更新与联系我们</h2>
+      <p>如本隐私政策因功能或法规变化而更新，我们会在本页面发布最新版本并注明更新日期。如对本隐私政策有任何疑问，请通过以下方式联系开发者：</p>
+      <p><strong>联系邮箱：</strong><a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a></p>
+
+      <footer class="footer">
+        <span>© 2026 轻压（QingYa）</span>
+        <div class="footer-links">
+          <a href="./support.html">技术支持与常见问题</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">使用条款（Apple Standard EULA）</a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- ==================== 繁體中文 ==================== -->
+    <main class="card" data-lang="zh-Hant">
+      <span class="badge">隱私權政策</span>
+      <h1>輕壓（QingYa）隱私權政策</h1>
+      <p class="meta">生效與更新日期：2026 年 12 月 19 日 · 適用版本：iOS / watchOS</p>
+
+      <div class="highlight">
+        <strong>一句話說明：</strong>輕壓是一款 <strong>100% 裝置端本機運算</strong> 的應用程式。我們不設開發者後端伺服器，不要求註冊帳號，不嵌入任何第三方廣告或統計追蹤 SDK，也絕不會將你的健康或生活資料上傳至開發者或任何第三方。
+      </div>
+
+      <h2>1. 零帳號、零開發者伺服器與零追蹤</h2>
+      <p>使用輕壓（QingYa）無需建立帳號，我們不收集你的姓名、手機號碼、電子郵件、地理位置或廣告識別碼（IDFA）。App 內不整合任何第三方資料分析、當機回報或廣告追蹤元件。</p>
+
+      <h2>2. Apple 健康（HealthKit）資料讀取與使用邊界</h2>
+      <p>僅在你明確授權後，輕壓會在你的裝置本機<strong>唯讀存取</strong>以下 Apple 健康資料，用於計算日間生理負荷變化、隔夜恢復趨勢及個人長期參考線：</p>
+      <ul>
+        <li>心率、心率變異性（HRV / SDNN）、逐搏心跳序列（Heartbeat Series）</li>
+        <li>睡眠分析、呼吸頻率、睡眠手腕溫度</li>
+        <li>體能訓練、活動能量與日常活動狀態（用於辨識運動與運動後恢復期）</li>
+        <li>正念分鐘（用於隔離主動呼吸訓練，避免干擾日常壓力評估）</li>
+        <li>經期紀錄（選用，用於提供更溫和的生理期基準體諒保護）</li>
+        <li>單導程心電圖紀錄（ECG，選用，僅在你主動點擊同步時於本機分析竇性心律片段）</li>
+      </ul>
+      <p>上述所有資料的處理 <strong>100% 在你的 iPhone 本機完成</strong>，輕壓嚴格遵循 Apple HealthKit 隱私權準則：絕不將任何健康資料用於廣告投放、使用者畫像、資料交易或分享給任何第三方。</p>
+
+      <h2>3. 本機儲存、跨裝置傳輸與 90 天精細紀錄清理</h2>
+      <p>計算後的個人趨勢摘要與生活紀錄保存在你的裝置本機資料庫（SwiftData），並透過 Apple 原生 App Groups 與 WatchConnectivity 在你自己的 iPhone、桌面小工具與 Apple Watch 之間同步輕量顯示快照。</p>
+      <p>遵循資料最小化原則，App 會自動清理超過 90 天的原始體徵明細與時間片快取，同時保留你的每日總結、生活標籤與長期趨勢。</p>
+
+      <h2>4. 選用的 iCloud 私有同步與本機備份</h2>
+      <p>如果你主動開啟 iCloud 同步功能，輕壓僅會將你的<strong>生活標籤、狀態模式標記及個人化偏好設定</strong>透過 Apple CloudKit 保存在<strong>你個人的 iCloud 私有資料庫（Private Database）</strong>中。開發者無法存取、檢視或解密你的 iCloud 私有資料。你的健康體徵本身由 Apple 健康與 iCloud 原生機制同步。</p>
+      <p>你也可隨時在 App「設定」中免費將個人紀錄匯出為本機 JSON / CSV 檔案，或從本機 JSON 備份一鍵還原。</p>
+
+      <h2>5. App 內購買與訂閱</h2>
+      <p>輕壓 Pro 的訂閱與買斷交易全數透過 Apple App Store（StoreKit 2）處理，並於本機完成加密憑證驗證。開發者不會接觸你的付款資訊、帳單地址或 Apple ID 帳戶資料。</p>
+
+      <h2>6. 你的資料控制權與刪除方式</h2>
+      <ul>
+        <li><strong>撤回健康授權：</strong>你可隨時前往 iPhone「系統設定 → 隱私權與安全性 → 健康 → 輕壓」關閉任意或全部資料讀取權限。</li>
+        <li><strong>刪除本機資料：</strong>移除輕壓即可清除裝置上的全部本機應用程式資料。</li>
+        <li><strong>刪除 iCloud 私有備份：</strong>如曾開啟 iCloud 同步，你可在「系統設定 → Apple ID → iCloud → 管理儲存空間」中隨時刪除輕壓的私有同步資料。</li>
+      </ul>
+
+      <h2>7. 兒童隱私</h2>
+      <p>輕壓不面向 13 歲（或所在司法管轄區規定之最低數位同意年齡）以下的兒童提供服務，亦不主動收集任何人的個人身分資訊。</p>
+
+      <h2>8. 非醫療聲明</h2>
+      <div class="notice">
+        輕壓（QingYa）並非醫療器材。App 內呈現的精力電量、生理負荷、隔夜恢復、呼吸與腕溫偏離提示及心電圖分析結果僅供日常健康參考與自我觀察，<strong>不構成醫療診斷、治療、治癒或預防任何疾病的依據</strong>。若感身體明顯不適，請儘速諮詢專業醫療人員。
+      </div>
+
+      <h2>9. 政策更新與聯絡我們</h2>
+      <p>如本隱私權政策因功能或法規調整而更新，我們會在本頁面發布最新版本並標註更新日期。如有任何疑問，請聯絡開發者：</p>
+      <p><strong>聯絡信箱：</strong><a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a></p>
+
+      <footer class="footer">
+        <span>© 2026 輕壓（QingYa）</span>
+        <div class="footer-links">
+          <a href="./support.html">技術支援與常見問題</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">使用條款（Apple Standard EULA）</a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- ==================== English ==================== -->
+    <main class="card" data-lang="en">
+      <span class="badge">Privacy Policy</span>
+      <h1>QingYa Privacy Policy</h1>
+      <p class="meta">Effective &amp; Last Updated: December 19, 2026 · Platforms: iOS &amp; watchOS</p>
+
+      <div class="highlight">
+        <strong>In short:</strong> QingYa is <strong>100% on-device</strong>. We operate no developer servers, require no account sign-up, include no third-party analytics or advertising SDKs, and never transmit your health or lifestyle data to the developer or any third party.
+      </div>
+
+      <h2>1. No Accounts, No Developer Servers, No Tracking</h2>
+      <p>QingYa does not require an account and does not collect your name, email address, phone number, location, or advertising identifier (IDFA). The app contains zero third-party analytics, crash-tracking, or advertising SDKs.</p>
+
+      <h2>2. Apple Health (HealthKit) Data &amp; Strict Use Boundaries</h2>
+      <p>Only after you grant permission, QingYa accesses the following Apple Health data in <strong>read-only mode on your device</strong> solely to calculate daytime autonomic physiological load, overnight recovery trends, and personal baselines:</p>
+      <ul>
+        <li>Heart Rate, Heart Rate Variability (HRV / SDNN), and Beat-to-Beat Heartbeat Series</li>
+        <li>Sleep Analysis, Respiratory Rate, and Sleeping Wrist Temperature</li>
+        <li>Workouts, Active Energy, and physical effort/activity data (to distinguish exercise and post-exercise recovery)</li>
+        <li>Mindful Sessions (to exclude intentional breathing sessions from daytime stress baselines)</li>
+        <li>Menstrual Flow (optional, for gentle baseline accommodation during menstrual cycles)</li>
+        <li>Single-lead Electrocardiogram (ECG) recordings (optional, analyzed locally on-device only when you initiate a sync)</li>
+      </ul>
+      <p>All physiological processing runs <strong>100% locally on your iPhone</strong>. In strict compliance with Apple HealthKit Guidelines, Health data is never used for advertising, profiling, data brokering, or shared with any third party.</p>
+
+      <h2>3. Local Storage, Device Sync &amp; 90-Day Detail Pruning</h2>
+      <p>Computed summaries and personal tags are stored locally on your device using SwiftData. Lightweight display snapshots are shared strictly among your own iPhone, Home/Lock Screen Widgets, and Apple Watch via Apple App Groups and WatchConnectivity.</p>
+      <p>Following data minimization principles, raw physiological samples and detailed daytime buckets older than 90 days are automatically pruned locally while preserving your daily summaries, tags, and long-term trends.</p>
+
+      <h2>4. Optional iCloud Private Sync &amp; Local Backups</h2>
+      <p>If you choose to enable iCloud Sync, QingYa stores only your <strong>lifestyle tags, personal status modes, deletion markers, and preferences</strong> inside <strong>your personal Apple iCloud Private Database (CloudKit)</strong>. The developer cannot view, access, or decrypt your private iCloud container. Health metrics themselves remain managed by Apple Health.</p>
+      <p>You may also export your records as local JSON/CSV files or restore from a local JSON backup at any time at no cost.</p>
+
+      <h2>5. In-App Purchases &amp; Subscriptions</h2>
+      <p>QingYa Pro subscriptions and lifetime unlocks are processed exclusively by Apple through the App Store (StoreKit 2) and verified on-device. The developer never receives your payment details, billing address, or Apple ID credentials.</p>
+
+      <h2>6. Your Controls &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>Revoke Health Access:</strong> Go to iPhone <em>Settings → Privacy &amp; Security → Health → QingYa</em> at any time to disable any or all permissions.</li>
+        <li><strong>Delete Local Data:</strong> Uninstalling QingYa removes all locally stored app data from your device.</li>
+        <li><strong>Delete iCloud Private Data:</strong> If you enabled iCloud Sync, you can delete QingYa's private container anytime in <em>Settings → Apple ID → iCloud → Manage Account Storage</em>.</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>QingYa is not directed to children under 13 (or the minimum digital consent age in your jurisdiction) and does not knowingly collect personal information from anyone.</p>
+
+      <h2>8. Non-Medical Disclaimer</h2>
+      <div class="notice">
+        QingYa is not a medical device. All energy scores, physiological load curves, overnight recovery insights, respiratory/temperature deviation notices, and ECG rhythm metrics are provided solely for general wellness and self-awareness and <strong>are not intended to diagnose, treat, cure, or prevent any disease or medical condition</strong>. Please consult a qualified healthcare professional if you have health concerns.
+      </div>
+
+      <h2>9. Updates &amp; Contact</h2>
+      <p>If this Privacy Policy is updated, the revised version and effective date will be posted on this page. For privacy questions, please contact the developer:</p>
+      <p><strong>Support Email:</strong> <a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a></p>
+
+      <footer class="footer">
+        <span>© 2026 QingYa</span>
+        <div class="footer-links">
+          <a href="./support.html">Support &amp; FAQ</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use (Apple Standard EULA)</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var supported = ["zh-Hans", "zh-Hant", "en"];
+      var sections = document.querySelectorAll("[data-lang]");
+      var buttons = document.querySelectorAll("[data-set-lang]");
+
+      function detectLang() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get("lang");
+        if (q && supported.indexOf(q) !== -1) return q;
+        var nav = (navigator.language || "zh-Hans").toLowerCase();
+        if (nav.indexOf("zh") === 0) {
+          if (nav.indexOf("tw") !== -1 || nav.indexOf("hk") !== -1 || nav.indexOf("mo") !== -1 || nav.indexOf("hant") !== -1) {
+            return "zh-Hant";
+          }
+          return "zh-Hans";
+        }
+        return "en";
+      }
+
+      function applyLang(lang) {
+        document.documentElement.lang = lang;
+        sections.forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-lang") === lang);
+        });
+        buttons.forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === lang);
+        });
+      }
+
+      document.body.classList.add("js-ready");
+      applyLang(detectLang());
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var lang = btn.getAttribute("data-set-lang");
+          applyLang(lang);
+          try {
+            var url = new URL(window.location.href);
+            url.searchParams.set("lang", lang);
+            window.history.replaceState(null, "", url.toString());
+          } catch (_) {}
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

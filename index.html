@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <title>轻压 · QingYa</title>
+  <meta name="description" content="轻压（QingYa）— Apple Watch 科学自主神经生理负荷与隔夜恢复伴侣，100% 端侧本地计算。" />
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #18202c;
+      --text-secondary: #526071;
+      --border: rgba(24, 32, 44, 0.09);
+      --accent: #2c7a7b;
+      --accent-soft: rgba(44, 122, 123, 0.12);
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1318;
+        --surface: #171d25;
+        --text: #eef2f7;
+        --text-secondary: #9aa7b8;
+        --border: rgba(238, 242, 247, 0.1);
+        --accent: #4fd1c5;
+        --accent-soft: rgba(79, 209, 197, 0.14);
+        --shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", sans-serif;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 520px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px 26px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .logo {
+      width: 54px;
+      height: 54px;
+      margin: 0 auto 14px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, var(--accent), #4299e1);
+      color: #fff;
+      font-size: 24px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h1 { margin: 0 0 8px; font-size: 24px; }
+    p { margin: 0 0 24px; color: var(--text-secondary); font-size: 14.5px; line-height: 1.65; }
+
+    .links {
+      display: grid;
+      gap: 10px;
+    }
+
+    a.btn {
+      display: block;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    a.btn.primary {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: transparent;
+    }
+
+    a.btn:hover { transform: translateY(-1px); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo" aria-hidden="true">Q</div>
+    <h1>轻压 · QingYa</h1>
+    <p>Apple Watch 科学自主神经生理负荷与隔夜恢复伴侣<br />100% On-Device Autonomic Load &amp; Recovery for Apple Watch</p>
+    <div class="links">
+      <a class="btn primary" href="./privacy.html">隐私政策 · 隱私權政策 · Privacy Policy</a>
+      <a class="btn" href="./support.html">技术支持与常见问题 · Support &amp; FAQ</a>
+      <a class="btn" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">使用条款 · Apple Standard EULA</a>
+    </div>
+  </main>
+</body>
+</html>
